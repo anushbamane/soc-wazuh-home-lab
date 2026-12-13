@@ -150,4 +150,4 @@ The following measures are recommended:
 The following screenshot shows the generated alert
 associated with custom Wazuh Rule 100101.
 
-![Wazuh Discover - Rule 100101](screenshots/01-failed-login-alert.png)
+![Wazuh Discover - Rule 100101](../screenshots/01-failed-login-alert.png)
