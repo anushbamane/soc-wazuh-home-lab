@@ -95,4 +95,4 @@ The following security recommendations are applicable:
 
 The following screenshot shows the Wazuh alert generated for encoded PowerShell execution, associated with Rule 92057.
 
-![Wazuh Discover - Rule 92057](screenshots/04-encoded-powershell.png)
+![Wazuh Discover - Rule 92057](../screenshots/04-encoded-powershell.png)
