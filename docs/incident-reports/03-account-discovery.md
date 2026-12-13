@@ -83,4 +83,4 @@ Since the observed activity involved legitimate Windows utilities and no malicio
 
 The following screenshot shows the Wazuh alert generated for account discovery activity, associated with Rule 92031.
 
-![Wazuh Discover - Rule 92031](screenshots/03-account-discovery.png)
+![Wazuh Discover - Rule 92031](../screenshots/03-account-discovery.png)
