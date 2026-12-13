@@ -112,4 +112,4 @@ The following measures are recommended:
 
 The following screenshot shows the generated alert associated with custom Wazuh Rule 100100 after the Guest account was enabled.
 
-![Wazuh Discover - Rule 100100](screenshots/02-guest-account-enabled.png)
+![Wazuh Discover - Rule 100100](../screenshots/02-guest-account-enabled.png)
