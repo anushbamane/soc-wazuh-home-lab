@@ -1,0 +1,1 @@
+# soc-wazuh-home-lab
